@@ -1,0 +1,4 @@
+// Trace of a wolf attacking the symbiote: state, distance, speed, cooldown and the symbiote's health, step by step.
+await ev('G.hooks.start(true)'); await ev('G.step(5)');
+await ev('G.loadAll()'); // models of later species arrive in the background; wait for all of them
+console.log(JSON.stringify(await ev('(() => { const p = G.player; G.setLevel(4); G.tp(40, 60); G.fauna.clear(); const a = G.spawn("wolf", 6); const out = []; for (let k = 0; k < 10; k++) { G.step(15, 0.033); out.push([a.state, +a.dist.toFixed(1), +a.speed.toFixed(1), +a.cool.toFixed(2), Math.round(p.hp), +(a.pos.y - p.pos.y).toFixed(1), a.mode, +a.stun.toFixed(1)]); } return { reach: +(a.len * 0.45 + p.size * 0.6 + 0.5).toFixed(2), alen: +a.len.toFixed(2), psize: +p.size.toFixed(2), out, formLevel: p.formLevel, mods: p.mods }; })()')));

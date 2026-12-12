@@ -1,0 +1,20 @@
+// Sea animals under water and flyers in the air, in the game world.
+await ev('G.hooks.start(true)'); await ev('G.step(5)');
+const J = async (label, code) => console.log(label, JSON.stringify(await ev(code)));
+await ev('G.loadAll()');
+await J('sea scene', `(() => { const p = G.player; G.setLevel(10); G.give('frog'); G.atmos.tod = 12; G.tp(-4200, 1900, -14); p.mode = 'swim'; p.yaw = 0.5; p.camYaw = 0; p.camPitch = 0.05; p.zoom = 1.0; p.morphT = 0; G.fauna.clear();
+  const ids = ['piranha', 'dolphin', 'shark', 'orca', 'plesio', 'mosa'], xs = [-1.5, -5, 3, 9, -13, 16], zs = [3, 9, 9, 16, 22, 30], ys = [-13.5, -12, -15, -11, -16, -13], out = [];
+  ids.forEach((id, i) => { const a = G.fauna.add(G.BY[id], p.pos.x + xs[i], p.pos.z + zs[i], 0); a.pos.y = ys[i]; a.mode = 'swim'; a.stun = 99; a.yaw = -1.25; a.sc = 1; a.mesh.scale.setScalar(1); out.push([id, a.c.constructor.name, a.mode, +a.len.toFixed(1)]); });
+  G.step(4, 0.033); document.getElementById('hud').hidden = true; G.step(2, 0.033, true); return { out, player: [p.mode, p.pos.y.toFixed(1)] }; })()`);
+await shot('s_sea');
+await J('sea moving', `(() => { const L = G.fauna.list.slice(0, 6), out = []; for (const a of L) { a.stun = 0; a.state = 'wander'; a.tgt.set(a.pos.x - 60, a.pos.y, a.pos.z + 8); a.timer = 30; a.home.copy(a.tgt); } G.step(30, 0.033); for (const a of L) out.push([a.sp.id, a.state, a.mode, +a.speed.toFixed(1), +a.pos.y.toFixed(1)]); document.getElementById('hud').hidden = true; G.step(2, 0.033, true); return out; })()`);
+await shot('s_seam');
+await J('air scene', `(() => { const p = G.player; G.setLevel(8); G.atmos.tod = 10; G.tp(-250, 2500); p.mode = 'ground'; p.yaw = 0.5; p.camYaw = 0; p.camPitch = -0.12; p.zoom = 0.8; p.morphT = 0; G.fauna.clear();
+  const ids = ['macaw', 'eagle', 'ptera', 'macaw', 'eagle', 'ptera'], xs = [-2.5, 0, 4, -3, 0.5, 6], zs = [4, 5, 8, 6, 8, 12], out = [];
+  ids.forEach((id, i) => { const a = G.fauna.add(G.BY[id], p.pos.x + xs[i], p.pos.z + zs[i], 0); a.stun = 99; a.yaw = -1.25; a.sc = 1; a.mesh.scale.setScalar(1); if (i >= 3) { a.mode = 'fly'; a.state = 'fly'; a.pos.y += 2.2 + i * 0.5; a.speed = a.sp.fly; } else { a.mode = 'ground'; a.state = 'idle'; } out.push([id, a.c.constructor.name, a.mode]); });
+  G.step(12, 0.033); document.getElementById('hud').hidden = true; G.step(2, 0.033, true); return out; })()`);
+await shot('s_air');
+await J('take off', `(() => { const L = G.fauna.list.slice(0, 6), out = []; for (const a of L) { a.stun = 0; } G.step(40, 0.033); for (const a of L) out.push([a.sp.id, a.state, a.mode, +a.speed.toFixed(1), +(a.pos.y - G.player.pos.y).toFixed(1)]); document.getElementById('hud').hidden = true; G.step(2, 0.033, true); return out; })()`);
+await shot('s_airm');
+await J('dissolve of a bird and a fish is its own', `(() => { const p = G.player; G.fauna.clear(); const a = G.spawn('macaw', 1.2), b = G.spawn('macaw', 3.5); a.stun = 99; b.stun = 99; a.mode = b.mode = 'ground'; G.step(3, 0.033); p.tryAbsorb(); G.step(26, 0.033); const mid = [+a.c.fx.y.toFixed(2), +b.c.fx.y.toFixed(2)]; G.step(60, 0.033); return { mid, otherFx: +b.c.fx.y.toFixed(2), genome: p.genome }; })()`);
+await J('final', 'G.step(3, 0.033, true)');

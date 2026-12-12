@@ -1,0 +1,1322 @@
+{
+  "models": {
+    "beast-lizard": {
+      "concepts": [
+        {
+          "task": "8978de2c-afa0-4d14-a724-3aed0217b9cc",
+          "file": "art/tripo/raw/beast-lizard-concept1.jpg"
+        }
+      ],
+      "concept": "8978de2c-afa0-4d14-a724-3aed0217b9cc",
+      "model": "edea5dec-75ee-4ac6-bcd5-6ff861e98d5e",
+      "check": {
+        "riggable": true,
+        "rig_type": "quadruped"
+      },
+      "rig": "f3ddfed3-bb5d-4e46-8300-3905975d6e7c"
+    },
+    "beast-turtle": {
+      "concepts": [
+        {
+          "task": "3a50a4e2-2f01-4854-a3fb-5c863132e423",
+          "file": "art/tripo/raw/beast-turtle-concept1.jpg"
+        }
+      ],
+      "concept": "3a50a4e2-2f01-4854-a3fb-5c863132e423",
+      "model": "f9f1da96-6c3a-422d-9124-70f8844ed2f3",
+      "check": {
+        "riggable": true,
+        "rig_type": "quadruped"
+      },
+      "rig": "a5a90541-78d7-4033-8c97-e2c384ea5ea2"
+    },
+    "beast-frog": {
+      "concepts": [
+        {
+          "task": "56c4ce4f-1861-4763-a75f-fba7987537b8",
+          "file": "art/tripo/raw/beast-frog-concept1.jpg"
+        }
+      ],
+      "concept": "56c4ce4f-1861-4763-a75f-fba7987537b8",
+      "model": "7f8af1bd-775e-4c23-8d38-5c2fbd67c25d",
+      "check": {
+        "riggable": true,
+        "rig_type": "quadruped"
+      },
+      "rig": "ce5edd21-d45b-4c79-a503-37bda0e9749c"
+    },
+    "beast-lemming": {
+      "concepts": [
+        {
+          "task": "d706a3df-ba7d-4d06-a81c-e6f2dfc6e068",
+          "file": "art/tripo/raw/beast-lemming-concept1.jpg"
+        },
+        {
+          "task": "81660e16-71ef-4628-9e09-c8287610568c",
+          "file": "art/tripo/raw/beast-lemming-concept2.jpg"
+        }
+      ],
+      "concept": "81660e16-71ef-4628-9e09-c8287610568c",
+      "model": "fc565f75-c315-4226-88d6-8c7713b472d5",
+      "rig": "69e3763b-262a-4c02-89d9-cf7babff1376"
+    },
+    "beast-jaguar": {
+      "concepts": [
+        {
+          "task": "1fce8b0f-6d66-4f52-90a8-d6b0bcfe212a",
+          "file": "art/tripo/raw/beast-jaguar-concept1.jpg"
+        }
+      ],
+      "concept": "1fce8b0f-6d66-4f52-90a8-d6b0bcfe212a",
+      "model": "f26733b7-5655-4753-bfd0-79b03a79e84d"
+    },
+    "beast-croc": {
+      "concepts": [
+        {
+          "task": "2b6b8221-bb72-425e-aed6-958e2a20c77a",
+          "file": "art/tripo/raw/beast-croc-concept1.jpg"
+        }
+      ],
+      "concept": "2b6b8221-bb72-425e-aed6-958e2a20c77a",
+      "model": "c754e674-3168-4d67-b343-08c49183ea22",
+      "check": {
+        "riggable": true,
+        "rig_type": "quadruped"
+      },
+      "rig": "8245b0f5-b518-47d3-9626-83722eada443"
+    },
+    "beast-lion": {
+      "concepts": [
+        {
+          "task": "448b9b23-88ed-41a1-bb9b-fec15eab0e5e",
+          "file": "art/tripo/raw/beast-lion-concept1.jpg"
+        },
+        {
+          "task": "fff7a647-bfc1-4aa4-9aaa-3831f840c455",
+          "file": "art/tripo/raw/beast-lion-concept2.jpg"
+        }
+      ],
+      "concept": "fff7a647-bfc1-4aa4-9aaa-3831f840c455",
+      "model": "b78c6aa1-cfc6-4ce8-91ca-7b3f0c97401b",
+      "rig": "9a913c35-c429-4dff-af40-e64f4f308bee"
+    },
+    "beast-polarbear": {
+      "concepts": [
+        {
+          "task": "a8de9f80-6331-4b1b-a90c-b90f22ef4452",
+          "file": "art/tripo/raw/beast-polarbear-concept1.jpg"
+        }
+      ],
+      "concept": "a8de9f80-6331-4b1b-a90c-b90f22ef4452",
+      "model": "340d557d-6293-4dee-8389-4da8214ce068",
+      "check": {
+        "riggable": true,
+        "rig_type": "quadruped"
+      },
+      "rig": "edee7df5-a72e-48db-98da-3d45ce0453f8"
+    },
+    "beast-camel": {
+      "concepts": [
+        {
+          "task": "218f93c4-7b55-4750-8f98-5c987f078092",
+          "file": "art/tripo/raw/beast-camel-concept1.jpg"
+        }
+      ],
+      "concept": "218f93c4-7b55-4750-8f98-5c987f078092",
+      "model": "99582737-78bc-4cf3-9fcb-899261353439",
+      "check": {
+        "riggable": true,
+        "rig_type": "quadruped"
+      },
+      "rig": "da8c0ef3-a0c5-46ef-acf3-14047976cdd8"
+    },
+    "beast-rhino": {
+      "concepts": [
+        {
+          "task": "e76bd010-fd09-4fd2-8e0a-fb4dbb78ed5c",
+          "file": "art/tripo/raw/beast-rhino-concept1.jpg"
+        }
+      ],
+      "concept": "e76bd010-fd09-4fd2-8e0a-fb4dbb78ed5c",
+      "model": "e01e03df-2168-44d4-a7a4-11c495a028c5",
+      "check": {
+        "riggable": true,
+        "rig_type": "quadruped"
+      },
+      "rig": "32dfbe99-7980-41fb-93a2-dab98198d950"
+    },
+    "beast-elephant": {
+      "concepts": [
+        {
+          "task": "02152ba2-ea41-45f9-bcba-38b7b97385b7",
+          "file": "art/tripo/raw/beast-elephant-concept1.jpg"
+        }
+      ],
+      "concept": "02152ba2-ea41-45f9-bcba-38b7b97385b7",
+      "model": "1e2c0bcb-9974-4b46-b624-b45376b38902",
+      "check": {
+        "riggable": true,
+        "rig_type": "quadruped"
+      },
+      "rig": "4b5a7b56-94d6-4632-8310-840aba111baa"
+    },
+    "beast-mammoth": {
+      "concepts": [
+        {
+          "task": "c6bb5991-46f2-426a-8ccc-d6776f651c5f",
+          "file": "art/tripo/raw/beast-mammoth-concept1.jpg"
+        }
+      ],
+      "concept": "c6bb5991-46f2-426a-8ccc-d6776f651c5f",
+      "model": "ad9187e9-4292-4ed4-be7c-dd5b9d4ebf54",
+      "check": {
+        "riggable": true,
+        "rig_type": "quadruped"
+      },
+      "rig": "f38d54e0-3366-457b-8c46-46a6718e97a4"
+    },
+    "beast-trike": {
+      "concepts": [
+        {
+          "task": "4f5e9112-d018-4aa5-961a-5344d61191e6",
+          "file": "art/tripo/raw/beast-trike-concept1.jpg"
+        }
+      ],
+      "concept": "4f5e9112-d018-4aa5-961a-5344d61191e6",
+      "model": "d40c440b-c6a9-4476-819e-2d31acd87415",
+      "check": {
+        "riggable": true,
+        "rig_type": "quadruped"
+      },
+      "rig": "e75c906b-2d9d-4451-8b50-390805505bfb"
+    },
+    "beast-brachio": {
+      "concepts": [
+        {
+          "task": "d480ba6d-03d9-4d1e-98ad-8abd5db4c091",
+          "file": "art/tripo/raw/beast-brachio-concept1.jpg"
+        }
+      ],
+      "concept": "d480ba6d-03d9-4d1e-98ad-8abd5db4c091",
+      "model": "02df7e99-64f0-42e2-b4bf-8f7cce0e3ca6",
+      "check": {
+        "riggable": true,
+        "rig_type": "quadruped"
+      },
+      "rig": "4d2a56ee-f853-46a2-bd45-fdc1999cdd45"
+    },
+    "beast-macaw": {
+      "concepts": [
+        {
+          "task": "8ef93320-f7d5-4681-b3e6-d70109dbaad2",
+          "file": "art/tripo/raw/beast-macaw-concept1.jpg"
+        }
+      ],
+      "concept": "8ef93320-f7d5-4681-b3e6-d70109dbaad2",
+      "model": "5e9433f9-1b2d-4311-aeeb-59d77bb0c932",
+      "check": {
+        "riggable": true,
+        "rig_type": "avian"
+      },
+      "rig": "38fbf571-2bc3-4a09-8914-ba9e9fdeb2f0"
+    },
+    "beast-eagle": {
+      "concepts": [
+        {
+          "task": "5f1c0739-8e0e-4d13-8acd-e89e2b72809a",
+          "file": "art/tripo/raw/beast-eagle-concept1.jpg"
+        }
+      ],
+      "concept": "5f1c0739-8e0e-4d13-8acd-e89e2b72809a",
+      "model": "d7ad5072-06cb-435d-994c-26ef1e99e3ba",
+      "check": {
+        "riggable": true,
+        "rig_type": "avian"
+      },
+      "rig": "0bf192fe-d2e4-4573-ad70-05078a95763e"
+    },
+    "beast-ptera": {
+      "concepts": [
+        {
+          "task": "5bb232ce-80fb-4737-b08f-08f2bd8936f9",
+          "file": "art/tripo/raw/beast-ptera-concept1.jpg"
+        }
+      ],
+      "concept": "5bb232ce-80fb-4737-b08f-08f2bd8936f9",
+      "model": "4233e2d0-681e-4431-922c-6ebc8e700946",
+      "check": {
+        "riggable": true,
+        "rig_type": "biped"
+      },
+      "rig": "a09ded76-9c34-4973-bf81-5d0b3367a034"
+    },
+    "beast-penguin": {
+      "concepts": [
+        {
+          "task": "1c9d4b87-69be-4241-b899-648762cb4c7f",
+          "file": "art/tripo/raw/beast-penguin-concept1.jpg"
+        }
+      ],
+      "concept": "1c9d4b87-69be-4241-b899-648762cb4c7f",
+      "model": "7bcc761b-480d-46e7-873d-4479a8cecf52",
+      "check": {
+        "riggable": true,
+        "rig_type": "biped"
+      },
+      "rig": "0364862c-7761-47b4-acfd-c710dd564f27"
+    },
+    "beast-raptor": {
+      "concepts": [
+        {
+          "task": "63615ba9-6485-4691-9c10-5902bb501d0d",
+          "file": "art/tripo/raw/beast-raptor-concept1.jpg"
+        }
+      ],
+      "concept": "63615ba9-6485-4691-9c10-5902bb501d0d",
+      "model": "86d2285b-c3a6-4c60-bab2-e932d5944981",
+      "check": {
+        "riggable": true,
+        "rig_type": "biped"
+      },
+      "rig": "c48413f8-f26f-41c9-9bbd-e88339ed476b"
+    },
+    "beast-trex": {
+      "concepts": [
+        {
+          "task": "6aa99bab-b6da-4fc0-8445-564badd640ed",
+          "file": "art/tripo/raw/beast-trex-concept1.jpg"
+        }
+      ],
+      "concept": "6aa99bab-b6da-4fc0-8445-564badd640ed",
+      "model": "f3d36327-dd92-412b-ad58-3a7f6967ce9c",
+      "check": {
+        "riggable": true,
+        "rig_type": "biped"
+      },
+      "rig": "83772df9-6fe8-477d-a40b-a9fccefe5045"
+    },
+    "beast-piranha": {
+      "concepts": [
+        {
+          "task": "b8aae3a1-c665-4cbc-8853-7e5e8f63f155",
+          "file": "art/tripo/raw/beast-piranha-concept1.jpg"
+        }
+      ],
+      "concept": "b8aae3a1-c665-4cbc-8853-7e5e8f63f155",
+      "model": "0b9f0cbf-0f8c-4d96-9d92-7184cd10c8ae",
+      "check": {
+        "riggable": true,
+        "rig_type": "aquatic"
+      }
+    },
+    "beast-dolphin": {
+      "concepts": [
+        {
+          "task": "acae6d50-2cc4-48f6-ae25-e2aec05dd65d",
+          "file": "art/tripo/raw/beast-dolphin-concept1.jpg"
+        }
+      ],
+      "concept": "acae6d50-2cc4-48f6-ae25-e2aec05dd65d",
+      "model": "ea57a2a7-03a8-484a-a6e2-edd7dc200b71",
+      "check": {
+        "riggable": true,
+        "rig_type": "aquatic"
+      }
+    },
+    "beast-shark": {
+      "concepts": [
+        {
+          "task": "4ae51d1a-c0af-45aa-8857-0d280f623752",
+          "file": "art/tripo/raw/beast-shark-concept1.jpg"
+        }
+      ],
+      "concept": "4ae51d1a-c0af-45aa-8857-0d280f623752",
+      "model": "a4c05c11-d053-4478-841a-adba642895e5",
+      "check": {
+        "riggable": true,
+        "rig_type": "aquatic"
+      }
+    },
+    "beast-orca": {
+      "concepts": [
+        {
+          "task": "bfdc9447-2ad4-4f63-b7ae-04c0db00303b",
+          "file": "art/tripo/raw/beast-orca-concept1.jpg"
+        },
+        {
+          "task": "8a6c01cb-fe51-4484-9d00-8e3cac77ee6e",
+          "file": "art/tripo/raw/beast-orca-concept2.jpg"
+        }
+      ],
+      "concept": "8a6c01cb-fe51-4484-9d00-8e3cac77ee6e",
+      "model": "40a1e3ae-f35e-4840-bde4-ca2636499261"
+    },
+    "beast-plesio": {
+      "concepts": [
+        {
+          "task": "519e35cd-ca7b-4838-a35f-4d3024443c7e",
+          "file": "art/tripo/raw/beast-plesio-concept1.jpg"
+        },
+        {
+          "task": "fa48a848-5bc7-41dc-829e-a1c8c896900d",
+          "file": "art/tripo/raw/beast-plesio-concept2.jpg"
+        },
+        {
+          "task": "65ab6e9d-4639-4e7a-b834-7856117668b2",
+          "file": "art/tripo/raw/beast-plesio-concept3.jpg"
+        },
+        {
+          "task": "bb6d1676-e46a-43cb-93f7-97d8a4b657ee",
+          "file": "art/tripo/raw/beast-plesio-concept4.jpg"
+        }
+      ],
+      "concept": "bb6d1676-e46a-43cb-93f7-97d8a4b657ee",
+      "model": "78c0f917-c664-452d-9a44-7fb5c1a23077",
+      "check": {
+        "riggable": true,
+        "rig_type": "quadruped"
+      }
+    },
+    "beast-mosa": {
+      "concepts": [
+        {
+          "task": "c1663cf9-ef9d-4ef0-87ed-c05f84da4783",
+          "file": "art/tripo/raw/beast-mosa-concept1.jpg"
+        }
+      ],
+      "concept": "c1663cf9-ef9d-4ef0-87ed-c05f84da4783",
+      "model": "8bc736a9-15dd-496f-84f3-25eb43b0104d",
+      "check": {
+        "riggable": true,
+        "rig_type": "quadruped"
+      }
+    },
+    "beast-symbiote": {
+      "concepts": [
+        {
+          "task": "d311560e-65c3-4ab5-89cf-3dd8501951c0",
+          "file": "art/tripo/raw/beast-symbiote-concept1.jpg"
+        },
+        {
+          "task": "997a8281-0814-403d-a331-c3b4380e269e",
+          "file": "art/tripo/raw/beast-symbiote-concept2.jpg"
+        }
+      ],
+      "concept": "997a8281-0814-403d-a331-c3b4380e269e",
+      "model": "74cd59f4-4389-4051-be2a-7aa34787effb",
+      "rig": "93d5ffa3-b98f-4174-9f53-0e594eb2ccad"
+    }
+  },
+  "ledger": [
+    {
+      "at": "2026-12-12T08:34:08.337Z",
+      "label": "beast-lizard образец",
+      "type": "text_to_image",
+      "task": "8978de2c-afa0-4d14-a724-3aed0217b9cc",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:34:12.429Z",
+      "label": "beast-turtle образец",
+      "type": "text_to_image",
+      "task": "3a50a4e2-2f01-4854-a3fb-5c863132e423",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:34:12.703Z",
+      "label": "beast-frog образец",
+      "type": "text_to_image",
+      "task": "56c4ce4f-1861-4763-a75f-fba7987537b8",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:34:16.654Z",
+      "label": "beast-lemming образец",
+      "type": "text_to_image",
+      "task": "d706a3df-ba7d-4d06-a81c-e6f2dfc6e068",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:34:21.181Z",
+      "label": "beast-jaguar образец",
+      "type": "text_to_image",
+      "task": "1fce8b0f-6d66-4f52-90a8-d6b0bcfe212a",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:34:25.183Z",
+      "label": "beast-croc образец",
+      "type": "text_to_image",
+      "task": "2b6b8221-bb72-425e-aed6-958e2a20c77a",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:34:27.207Z",
+      "label": "beast-lion образец",
+      "type": "text_to_image",
+      "task": "448b9b23-88ed-41a1-bb9b-fec15eab0e5e",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:34:31.020Z",
+      "label": "beast-polarbear образец",
+      "type": "text_to_image",
+      "task": "a8de9f80-6331-4b1b-a90c-b90f22ef4452",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:34:35.239Z",
+      "label": "beast-camel образец",
+      "type": "text_to_image",
+      "task": "218f93c4-7b55-4750-8f98-5c987f078092",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:34:42.829Z",
+      "label": "beast-rhino образец",
+      "type": "text_to_image",
+      "task": "e76bd010-fd09-4fd2-8e0a-fb4dbb78ed5c",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:34:44.342Z",
+      "label": "beast-elephant образец",
+      "type": "text_to_image",
+      "task": "02152ba2-ea41-45f9-bcba-38b7b97385b7",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:34:51.550Z",
+      "label": "beast-mammoth образец",
+      "type": "text_to_image",
+      "task": "c6bb5991-46f2-426a-8ccc-d6776f651c5f",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:34:53.997Z",
+      "label": "beast-trike образец",
+      "type": "text_to_image",
+      "task": "4f5e9112-d018-4aa5-961a-5344d61191e6",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:35:01.716Z",
+      "label": "beast-brachio образец",
+      "type": "text_to_image",
+      "task": "d480ba6d-03d9-4d1e-98ad-8abd5db4c091",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:35:05.976Z",
+      "label": "beast-macaw образец",
+      "type": "text_to_image",
+      "task": "8ef93320-f7d5-4681-b3e6-d70109dbaad2",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:35:09.735Z",
+      "label": "beast-eagle образец",
+      "type": "text_to_image",
+      "task": "5f1c0739-8e0e-4d13-8acd-e89e2b72809a",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:35:10.496Z",
+      "label": "beast-ptera образец",
+      "type": "text_to_image",
+      "task": "5bb232ce-80fb-4737-b08f-08f2bd8936f9",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:35:14.454Z",
+      "label": "beast-penguin образец",
+      "type": "text_to_image",
+      "task": "1c9d4b87-69be-4241-b899-648762cb4c7f",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:35:16.551Z",
+      "label": "beast-raptor образец",
+      "type": "text_to_image",
+      "task": "63615ba9-6485-4691-9c10-5902bb501d0d",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:35:20.660Z",
+      "label": "beast-trex образец",
+      "type": "text_to_image",
+      "task": "6aa99bab-b6da-4fc0-8445-564badd640ed",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:35:23.948Z",
+      "label": "beast-piranha образец",
+      "type": "text_to_image",
+      "task": "b8aae3a1-c665-4cbc-8853-7e5e8f63f155",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:35:27.642Z",
+      "label": "beast-dolphin образец",
+      "type": "text_to_image",
+      "task": "acae6d50-2cc4-48f6-ae25-e2aec05dd65d",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:35:28.398Z",
+      "label": "beast-shark образец",
+      "type": "text_to_image",
+      "task": "4ae51d1a-c0af-45aa-8857-0d280f623752",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:35:32.441Z",
+      "label": "beast-orca образец",
+      "type": "text_to_image",
+      "task": "bfdc9447-2ad4-4f63-b7ae-04c0db00303b",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:35:34.493Z",
+      "label": "beast-plesio образец",
+      "type": "text_to_image",
+      "task": "519e35cd-ca7b-4838-a35f-4d3024443c7e",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:35:43.625Z",
+      "label": "beast-mosa образец",
+      "type": "text_to_image",
+      "task": "c1663cf9-ef9d-4ef0-87ed-c05f84da4783",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:37:42.730Z",
+      "label": "beast-lion образец",
+      "type": "text_to_image",
+      "task": "fff7a647-bfc1-4aa4-9aaa-3831f840c455",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:37:43.115Z",
+      "label": "beast-orca образец",
+      "type": "text_to_image",
+      "task": "8a6c01cb-fe51-4484-9d00-8e3cac77ee6e",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:37:46.665Z",
+      "label": "beast-lemming образец",
+      "type": "text_to_image",
+      "task": "81660e16-71ef-4628-9e09-c8287610568c",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:38:40.756Z",
+      "label": "beast-lizard модель",
+      "type": "image_to_model",
+      "task": "edea5dec-75ee-4ac6-bcd5-6ff861e98d5e",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:38:40.946Z",
+      "label": "beast-croc модель",
+      "type": "image_to_model",
+      "task": "c754e674-3168-4d67-b343-08c49183ea22",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:38:41.142Z",
+      "label": "beast-jaguar модель",
+      "type": "image_to_model",
+      "task": "f26733b7-5655-4753-bfd0-79b03a79e84d",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:38:53.383Z",
+      "label": "beast-turtle модель",
+      "type": "image_to_model",
+      "task": "f9f1da96-6c3a-422d-9124-70f8844ed2f3",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:39:22.301Z",
+      "label": "beast-frog модель",
+      "type": "image_to_model",
+      "task": "7f8af1bd-775e-4c23-8d38-5c2fbd67c25d",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:40:06.774Z",
+      "label": "beast-camel модель",
+      "type": "image_to_model",
+      "task": "99582737-78bc-4cf3-9fcb-899261353439",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:40:08.228Z",
+      "label": "beast-rhino модель",
+      "type": "image_to_model",
+      "task": "e01e03df-2168-44d4-a7a4-11c495a028c5",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:40:15.094Z",
+      "label": "beast-polarbear модель",
+      "type": "image_to_model",
+      "task": "340d557d-6293-4dee-8389-4da8214ce068",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:40:23.947Z",
+      "label": "beast-elephant модель",
+      "type": "image_to_model",
+      "task": "1e2c0bcb-9974-4b46-b624-b45376b38902",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:40:57.161Z",
+      "label": "beast-mammoth модель",
+      "type": "image_to_model",
+      "task": "ad9187e9-4292-4ed4-be7c-dd5b9d4ebf54",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:41:21.355Z",
+      "label": "beast-trike модель",
+      "type": "image_to_model",
+      "task": "d40c440b-c6a9-4476-819e-2d31acd87415",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:41:25.975Z",
+      "label": "beast-brachio модель",
+      "type": "image_to_model",
+      "task": "02df7e99-64f0-42e2-b4bf-8f7cce0e3ca6",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:41:29.604Z",
+      "label": "beast-macaw модель",
+      "type": "image_to_model",
+      "task": "5e9433f9-1b2d-4311-aeeb-59d77bb0c932",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:41:33.963Z",
+      "label": "beast-eagle модель",
+      "type": "image_to_model",
+      "task": "d7ad5072-06cb-435d-994c-26ef1e99e3ba",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:42:02.696Z",
+      "label": "beast-jaguar проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "83039772-d4da-4446-88f1-60eb37eb3576",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:42:11.681Z",
+      "label": "beast-ptera модель",
+      "type": "image_to_model",
+      "task": "4233e2d0-681e-4431-922c-6ebc8e700946",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:42:20.889Z",
+      "label": "beast-jaguar скелет",
+      "type": "animate_rig",
+      "task": "5f3282a3-cb5d-4e39-a3a9-9867264824b2",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:42:39.671Z",
+      "label": "beast-raptor модель",
+      "type": "image_to_model",
+      "task": "86d2285b-c3a6-4c60-bab2-e932d5944981",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:42:42.662Z",
+      "label": "beast-trex модель",
+      "type": "image_to_model",
+      "task": "f3d36327-dd92-412b-ad58-3a7f6967ce9c",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:42:48.270Z",
+      "label": "beast-penguin модель",
+      "type": "image_to_model",
+      "task": "7bcc761b-480d-46e7-873d-4479a8cecf52",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:42:48.402Z",
+      "label": "beast-piranha модель",
+      "type": "image_to_model",
+      "task": "0b9f0cbf-0f8c-4d96-9d92-7184cd10c8ae",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:43:28.915Z",
+      "label": "beast-dolphin модель",
+      "type": "image_to_model",
+      "task": "ea57a2a7-03a8-484a-a6e2-edd7dc200b71",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:44:05.091Z",
+      "label": "beast-shark модель",
+      "type": "image_to_model",
+      "task": "a4c05c11-d053-4478-841a-adba642895e5",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:44:11.741Z",
+      "label": "beast-plesio модель",
+      "type": "image_to_model",
+      "task": "9a165d30-9e5a-4077-bf35-392c21d730b1",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:44:13.746Z",
+      "label": "beast-mosa модель",
+      "type": "image_to_model",
+      "task": "8bc736a9-15dd-496f-84f3-25eb43b0104d",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:44:46.248Z",
+      "label": "beast-turtle проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "6356a5b4-51a2-4af9-aaff-08c56e14a25b",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:46.267Z",
+      "label": "beast-camel проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "734e4cb4-d29f-456f-a6dd-6e67ec30e5af",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:46.580Z",
+      "label": "beast-lizard проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "371e9df4-7bdd-4e9c-81e0-15588f821b3a",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:46.669Z",
+      "label": "beast-croc проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "01bc2e2b-744a-4391-819a-eac4a3eaaa08",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:46.843Z",
+      "label": "beast-polarbear проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "71ff41e9-8c86-4ef9-8eed-82138966566f",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:47.014Z",
+      "label": "beast-frog проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "90287ebc-0eab-47ef-a5a4-29b38a410d21",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:50.986Z",
+      "label": "beast-rhino проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "d24104dc-d5b2-41df-9e47-bb24a8f587fa",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:51.029Z",
+      "label": "beast-elephant проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "63e8beb2-916e-4ca4-a968-00f2bbb0ba59",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:51.402Z",
+      "label": "beast-trike проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "d59cdc0a-48b6-42b9-bab1-efa8dfab8899",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:51.772Z",
+      "label": "beast-macaw проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "a7507de7-9005-4ecb-b839-6d7e9f333456",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:51.971Z",
+      "label": "beast-mammoth проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "77e455df-fa89-4268-b404-1ce76991d9a6",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:52.068Z",
+      "label": "beast-brachio проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "49e27000-9769-49b7-82db-c2d0875968c3",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:55.731Z",
+      "label": "beast-eagle проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "2c2912d8-4906-4155-8440-5163204aef08",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:55.769Z",
+      "label": "beast-ptera проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "ce2c9aa3-b563-4301-8d5f-690ba6215b5c",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:56.144Z",
+      "label": "beast-penguin проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "f3aba2b4-a7a1-4e44-8a6c-29643e29fdae",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:56.502Z",
+      "label": "beast-raptor проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "d650bd69-044a-4008-8f83-850e4c3d3f44",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:56.708Z",
+      "label": "beast-trex проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "eb59d876-23de-496a-8447-10fbc04b2ec3",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:44:56.798Z",
+      "label": "beast-piranha проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "afbd3e53-28d4-44ab-927d-d582757ee1f7",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:45:00.483Z",
+      "label": "beast-dolphin проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "261125d3-1036-40e4-94c3-9e3a4f2c7599",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:45:00.623Z",
+      "label": "beast-shark проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "4a3d2121-022d-417e-baa0-a0fff0a7ef78",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:45:00.885Z",
+      "label": "beast-plesio проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "e967935a-e64f-474b-9feb-30344216614f",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:45:01.257Z",
+      "label": "beast-mosa проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "78154a5d-7a89-4df3-8dfd-2137ba1dfc96",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:45:53.313Z",
+      "label": "beast-orca модель",
+      "type": "image_to_model",
+      "task": "40a1e3ae-f35e-4840-bde4-ca2636499261",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:46:06.831Z",
+      "label": "beast-lion модель",
+      "type": "image_to_model",
+      "task": "b78c6aa1-cfc6-4ce8-91ca-7b3f0c97401b",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:46:08.211Z",
+      "label": "beast-lizard проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "a6746fd9-1e97-423d-ab97-a1afd604c046",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:46:08.576Z",
+      "label": "beast-croc проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "3775dd19-c36a-4916-9702-1f80ddd68b26",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:46:08.601Z",
+      "label": "beast-turtle проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "5c838e9e-26b4-4faf-b860-205d703a8f10",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:46:08.687Z",
+      "label": "beast-frog проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "504229ad-127c-4cdb-aa46-1b77362f96fb",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:46:09.251Z",
+      "label": "beast-camel проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "96a0c78c-8e53-40af-93f3-a0355ef182b6",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:46:10.600Z",
+      "label": "beast-lemming модель",
+      "type": "image_to_model",
+      "task": "fc565f75-c315-4226-88d6-8c7713b472d5",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T08:46:21.194Z",
+      "label": "beast-lizard скелет",
+      "type": "animate_rig",
+      "task": "f3ddfed3-bb5d-4e46-8300-3905975d6e7c",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:46:27.147Z",
+      "label": "beast-polarbear проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "d383bed4-b473-4ccc-84ac-06bf7486c6ce",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:46:34.092Z",
+      "label": "beast-croc скелет",
+      "type": "animate_rig",
+      "task": "8245b0f5-b518-47d3-9626-83722eada443",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:46:39.809Z",
+      "label": "beast-rhino проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "5c9bc3c8-91d0-4b2f-929e-a7a591b54a37",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:46:46.127Z",
+      "label": "beast-turtle скелет",
+      "type": "animate_rig",
+      "task": "a5a90541-78d7-4033-8c97-e2c384ea5ea2",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:46:51.546Z",
+      "label": "beast-elephant проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "b1d5261e-328f-464f-b0aa-0dd4fe8be019",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:46:54.831Z",
+      "label": "beast-frog скелет",
+      "type": "animate_rig",
+      "task": "ce5edd21-d45b-4c79-a503-37bda0e9749c",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:47:00.543Z",
+      "label": "beast-mammoth проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "8181f944-7ca7-47ea-9f3f-cfe2f88dc616",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:47:15.998Z",
+      "label": "beast-camel скелет",
+      "type": "animate_rig",
+      "task": "da8c0ef3-a0c5-46ef-acf3-14047976cdd8",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:47:21.481Z",
+      "label": "beast-trike проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "c1b60af7-52da-4c42-a943-bf66f1f91e21",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:47:26.223Z",
+      "label": "beast-polarbear скелет",
+      "type": "animate_rig",
+      "task": "edee7df5-a72e-48db-98da-3d45ce0453f8",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:47:32.108Z",
+      "label": "beast-brachio проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "124a6529-14e1-4d43-a00d-712d1772dbe4",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:47:38.241Z",
+      "label": "beast-rhino скелет",
+      "type": "animate_rig",
+      "task": "32dfbe99-7980-41fb-93a2-dab98198d950",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:47:44.713Z",
+      "label": "beast-macaw проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "60ab21e5-e446-4cc7-80b1-2301dc31275d",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:47:49.725Z",
+      "label": "beast-elephant скелет",
+      "type": "animate_rig",
+      "task": "4b5a7b56-94d6-4632-8310-840aba111baa",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:47:55.350Z",
+      "label": "beast-eagle проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "caa22529-8567-45ec-9b09-0538a366f59b",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:48:03.001Z",
+      "label": "beast-mammoth скелет",
+      "type": "animate_rig",
+      "task": "f38d54e0-3366-457b-8c46-46a6718e97a4",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:48:32.028Z",
+      "label": "beast-trike скелет",
+      "type": "animate_rig",
+      "task": "e75c906b-2d9d-4451-8b50-390805505bfb",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:48:47.246Z",
+      "label": "beast-brachio скелет",
+      "type": "animate_rig",
+      "task": "4d2a56ee-f853-46a2-bd45-fdc1999cdd45",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:48:50.771Z",
+      "label": "beast-macaw скелет",
+      "type": "animate_rig",
+      "task": "38fbf571-2bc3-4a09-8914-ba9e9fdeb2f0",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:49:01.694Z",
+      "label": "beast-eagle скелет",
+      "type": "animate_rig",
+      "task": "0bf192fe-d2e4-4573-ad70-05078a95763e",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:49:29.737Z",
+      "label": "beast-ptera проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "5c030b79-4497-4ef1-a83f-7b1662d57826",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:49:29.773Z",
+      "label": "beast-lion проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "30d853ba-98c6-4f7a-b8c4-de7bc3dbe86c",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:49:29.787Z",
+      "label": "beast-lemming проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "3e2323e7-1e6b-4e84-875f-7f04ec302fff",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:49:29.993Z",
+      "label": "beast-penguin проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "36842444-bd17-41e9-a244-f11289354e07",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:49:30.132Z",
+      "label": "beast-raptor проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "feeb77fe-1c23-4491-8ee5-c606334129e1",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T08:49:31.238Z",
+      "label": "beast-plesio образец",
+      "type": "text_to_image",
+      "task": "fa48a848-5bc7-41dc-829e-a1c8c896900d",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:49:49.682Z",
+      "label": "beast-plesio образец",
+      "type": "text_to_image",
+      "task": "65ab6e9d-4639-4e7a-b834-7856117668b2",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:50:23.669Z",
+      "label": "beast-lemming скелет",
+      "type": "animate_rig",
+      "task": "69e3763b-262a-4c02-89d9-cf7babff1376",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:50:28.137Z",
+      "label": "beast-penguin скелет",
+      "type": "animate_rig",
+      "task": "6168e6ac-62f8-4ffb-bb33-a963823dbecb",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:50:32.497Z",
+      "label": "beast-ptera скелет",
+      "type": "animate_rig",
+      "task": "a09ded76-9c34-4973-bf81-5d0b3367a034",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:50:45.921Z",
+      "label": "beast-lion скелет",
+      "type": "animate_rig",
+      "task": "9ebfc07c-b1c4-446a-9c78-a378a6c762ff",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:50:54.575Z",
+      "label": "beast-raptor скелет",
+      "type": "animate_rig",
+      "task": "c48413f8-f26f-41c9-9bbd-e88339ed476b",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T08:51:17.060Z",
+      "label": "beast-plesio образец",
+      "type": "text_to_image",
+      "task": "bb6d1676-e46a-43cb-93f7-97d8a4b657ee",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T08:52:40.863Z",
+      "label": "beast-plesio модель",
+      "type": "image_to_model",
+      "task": "78c0f917-c664-452d-9a44-7fb5c1a23077",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T09:03:00.777Z",
+      "label": "beast-trex проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "6ad1091b-e5dc-408f-9328-0603deafbc77",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T09:03:00.798Z",
+      "label": "beast-penguin проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "7913204e-f1f6-441a-b878-9532b6b06d0d",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T09:03:01.094Z",
+      "label": "beast-lion проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "0b4d166e-89ab-4506-85e4-b89eb6a1c430",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T09:03:14.668Z",
+      "label": "beast-trex скелет",
+      "type": "animate_rig",
+      "task": "83772df9-6fe8-477d-a40b-a9fccefe5045",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T09:03:15.085Z",
+      "label": "beast-penguin скелет",
+      "type": "animate_rig",
+      "task": "0364862c-7761-47b4-acfd-c710dd564f27",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T09:03:28.534Z",
+      "label": "beast-lion скелет",
+      "type": "animate_rig",
+      "task": "9a913c35-c429-4dff-af40-e64f4f308bee",
+      "credits": 25
+    },
+    {
+      "at": "2026-12-12T09:30:19.363Z",
+      "label": "beast-symbiote образец",
+      "type": "text_to_image",
+      "task": "d311560e-65c3-4ab5-89cf-3dd8501951c0",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T09:30:51.211Z",
+      "label": "beast-symbiote образец",
+      "type": "text_to_image",
+      "task": "997a8281-0814-403d-a331-c3b4380e269e",
+      "credits": 5
+    },
+    {
+      "at": "2026-12-12T09:32:23.203Z",
+      "label": "beast-symbiote модель",
+      "type": "image_to_model",
+      "task": "74cd59f4-4389-4051-be2a-7aa34787effb",
+      "credits": 30
+    },
+    {
+      "at": "2026-12-12T09:32:30.170Z",
+      "label": "beast-symbiote проверка скелета",
+      "type": "animate_prerigcheck",
+      "task": "cefe6db2-6bf4-49f5-86c6-4c50bf771f16",
+      "credits": 0
+    },
+    {
+      "at": "2026-12-12T09:36:22.199Z",
+      "label": "beast-symbiote скелет",
+      "type": "animate_rig",
+      "task": "93d5ffa3-b98f-4174-9f53-0e594eb2ccad",
+      "credits": 25
+    }
+  ]
+}

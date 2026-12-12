@@ -1,0 +1,19 @@
+{
+  "name": "simbiot",
+  "version": "0.5.0",
+  "description": "Симбиот — симулятор эволюции в браузере (three.js)",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:dev": "node build.mjs --nomin && node build.mjs --dev"
+  },
+  "dependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "esbuild": "^0.28.2",
+    "meshoptimizer": "^1.3.0",
+    "sharp": "^0.35.6",
+    "three": "^0.170.0"
+  },
+  "private": true
+}

@@ -1,0 +1,251 @@
+{
+ "version": "v3.1-20260211",
+ "rigSpec": "mixamo",
+ "rigVersion": "",
+ "rigVersionFour": "v2.5-20260210",
+ "anims": [
+  "walk"
+ ],
+ "presets": {},
+ "presetsFour": {
+  "walk": "preset:quadruped:walk"
+ },
+ "leads": {
+  "beast": {
+   "lead": "A single wild animal, 3D video game asset concept, three-quarter front view from the left at eye level, the whole animal visible from nose to tail, standing on all four legs, legs straight and clearly separated, head forward and level, mouth closed.",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted fur texture with soft colour variation, soft matte materials",
+   "concept": "Plain light grey background, even studio lighting, no cast shadows, no ground, no grass, no water, no text, no letters"
+  }
+ },
+ "groupDefaults": {
+  "beast": {
+   "textureQuality": "standard",
+   "geometry": "standard",
+   "faces": 14000
+  }
+ },
+ "models": [
+  {
+   "id": "beast-frog",
+   "group": "beast",
+   "name": "Лягушка",
+   "prompt": "a common green frog: smooth moist bright green skin with darker olive spots on the back, pale cream belly, big bulging golden eyes on top of a wide flat head, long folded hind legs with webbed toes, short front legs",
+   "rigType": "quadruped",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials",
+   "lead": "A single wild animal, 3D video game asset concept, three-quarter front view from the left slightly from above, the whole animal visible from nose to tail tip, standing low on all four legs spread out to the sides, all four legs clearly visible and separated from the body, head forward and level, mouth closed, tail straight back."
+  },
+  {
+   "id": "beast-lizard",
+   "group": "beast",
+   "name": "Ящерица",
+   "prompt": "a desert sand lizard: slender body with a long thin tapering tail, sandy beige scaly skin with brown bands and speckles, narrow pointed head, dark eyes, four short legs with long thin toes",
+   "rigType": "quadruped",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials",
+   "lead": "A single wild animal, 3D video game asset concept, three-quarter front view from the left slightly from above, the whole animal visible from nose to tail tip, standing low on all four legs spread out to the sides, all four legs clearly visible and separated from the body, head forward and level, mouth closed, tail straight back."
+  },
+  {
+   "id": "beast-lemming",
+   "group": "beast",
+   "name": "Лемминг",
+   "prompt": "an arctic lemming: tiny round plump rodent body like a small hamster, thick soft fur reddish-brown on the back with a dark stripe and pale grey-buff belly, short rounded head with black bead eyes and tiny ears hidden in the fur, no visible tail, short legs",
+   "rigType": "quadruped"
+  },
+  {
+   "id": "beast-jaguar",
+   "group": "beast",
+   "name": "Ягуар",
+   "prompt": "a jaguar: powerful stocky big cat, short golden-orange fur covered with black rosettes with dark centres, white chest and belly with black spots, massive broad head with strong jaws, amber eyes, small rounded ears, long spotted tail with black rings near the tip, thick muscular legs",
+   "rigType": "quadruped",
+   "faces": 18000
+  },
+  {
+   "id": "beast-turtle",
+   "group": "beast",
+   "name": "Черепаха",
+   "prompt": "a river turtle: wide domed olive-brown shell with a pattern of scutes, yellowish shell edge, wrinkled dark green skin with yellow stripes on the neck and head, small head stretched forward, four short clawed webbed legs, short pointed tail",
+   "rigType": "quadruped",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials",
+   "lead": "A single wild animal, 3D video game asset concept, three-quarter front view from the left slightly from above, the whole animal visible from nose to tail tip, standing low on all four legs spread out to the sides, all four legs clearly visible and separated from the body, head forward and level, mouth closed, tail straight back."
+  },
+  {
+   "id": "beast-croc",
+   "group": "beast",
+   "name": "Крокодил",
+   "prompt": "a Nile crocodile: very long low armoured body, olive-green and dark brown scaly skin with rows of raised bony scutes along the back and tail, pale yellowish belly, long flat broad snout with teeth visible along the closed jaws, yellow-green eyes, massive long tail with a serrated crest, four short strong legs",
+   "rigType": "quadruped",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials",
+   "lead": "A single wild animal, 3D video game asset concept, three-quarter front view from the left slightly from above, the whole animal visible from nose to tail tip, standing low on all four legs spread out to the sides, all four legs clearly visible and separated from the body, head forward and level, mouth closed, tail straight back."
+  },
+  {
+   "id": "beast-lion",
+   "group": "beast",
+   "name": "Лев",
+   "prompt": "an adult male African lion with the natural anatomy and face of a real lion: muscular tawny golden short-furred body, huge thick dark brown and golden mane around the head, neck and chest, broad realistic face with a pinkish-brown nose, amber eyes, rounded ears, long tail with a dark tuft at the tip, big paws",
+   "rigType": "quadruped",
+   "style": "Semi-realistic look for a wildlife game, like a museum-quality animal figurine: natural proportions of the real animal, not a cartoon character, hand-painted fur texture with soft colour variation, soft matte materials"
+  },
+  {
+   "id": "beast-camel",
+   "group": "beast",
+   "name": "Верблюд",
+   "prompt": "a dromedary camel: tall long-legged body with a single large hump on the back, short sandy-beige fur with darker shaggy fur on the top of the hump, shoulders and throat, long curved neck, long head with a split upper lip, big dark eyes with long lashes, small ears, wide two-toed feet, thin tail with a tuft",
+   "rigType": "quadruped"
+  },
+  {
+   "id": "beast-polarbear",
+   "group": "beast",
+   "name": "Белый медведь",
+   "prompt": "a polar bear: huge heavy body with a long neck, thick creamy white fur, small rounded ears, long tapered muzzle with a black nose, small dark eyes, very short tail, massive legs with wide furry paws and black claws",
+   "rigType": "quadruped"
+  },
+  {
+   "id": "beast-rhino",
+   "group": "beast",
+   "name": "Носорог",
+   "prompt": "a white rhinoceros: massive barrel-shaped body, thick wrinkled grey skin with folds at the shoulders and hips, big long head held low with two horns on the snout, the front horn long and curved, wide square lips, small eyes, tube-shaped ears, short thick legs with three toes, thin tail with a small tuft",
+   "rigType": "quadruped",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials"
+  },
+  {
+   "id": "beast-elephant",
+   "group": "beast",
+   "name": "Слон",
+   "prompt": "an African bush elephant: enormous grey wrinkled body, very large fan-shaped ears held slightly out from the head, long thick trunk hanging straight down almost to the ground, two long curved ivory tusks, small eyes, column-like legs with round feet and pale toenails, thin tail with a dark tuft",
+   "rigType": "quadruped",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials"
+  },
+  {
+   "id": "beast-mammoth",
+   "group": "beast",
+   "name": "Мамонт",
+   "prompt": "a woolly mammoth: enormous body with a high domed head and a sloping back, covered with long shaggy dark reddish-brown fur hanging down the sides, long thick furry trunk hanging down, two very long ivory tusks strongly curved upward and inward, small furry ears, column-like legs, short tail",
+   "rigType": "quadruped"
+  },
+  {
+   "id": "beast-trike",
+   "group": "beast",
+   "name": "Трицератопс",
+   "prompt": "a Triceratops dinosaur: huge heavy four-legged body, pebbly scaly olive-green and tan skin with darker bands, enormous head with a large round bony neck frill edged with small spikes and patterned in orange-red, two long brow horns pointing forward and one short nose horn, parrot-like beak, short thick legs, thick tapering tail",
+   "rigType": "quadruped",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials"
+  },
+  {
+   "id": "beast-brachio",
+   "group": "beast",
+   "name": "Брахиозавр",
+   "prompt": "a Brachiosaurus sauropod dinosaur: gigantic body with front legs longer than hind legs and a back sloping down toward the tail, extremely long neck raised steeply upward, small head with a rounded crest above the eyes, pebbly grey-green skin with a pale underside and faint darker stripes, four column-like legs, long tapering tail",
+   "rigType": "quadruped",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials"
+  },
+  {
+   "id": "beast-macaw",
+   "group": "beast",
+   "name": "Попугай ара",
+   "prompt": "a scarlet macaw parrot: bright scarlet-red body and head, wings with a yellow band and blue flight feathers, very long pointed red and blue tail, white bare face patch, large curved pale upper beak with a black lower beak",
+   "rigType": "avian",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted feather texture with soft colour variation, soft matte materials",
+   "lead": "A single flying animal, 3D video game asset concept, three-quarter front view from the left slightly from above, the whole animal visible, gliding with both wings fully spread wide open to the sides and level, legs tucked under the body, head forward, beak closed."
+  },
+  {
+   "id": "beast-eagle",
+   "group": "beast",
+   "name": "Орёл",
+   "prompt": "a bald eagle: dark chocolate-brown body and broad wings with separated primary feathers at the tips, pure white head and white fan-shaped tail, large hooked yellow beak, yellow eyes, yellow feet with black talons",
+   "rigType": "avian",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted feather texture with soft colour variation, soft matte materials",
+   "lead": "A single flying animal, 3D video game asset concept, three-quarter front view from the left slightly from above, the whole animal visible, gliding with both wings fully spread wide open to the sides and level, legs tucked under the body, head forward, beak closed."
+  },
+  {
+   "id": "beast-ptera",
+   "group": "beast",
+   "name": "Птеродактиль",
+   "prompt": "a Pteranodon pterosaur flying reptile: slim tan and brown leathery body, very long narrow membranous wings, long toothless pointed beak, long backward-pointing orange-red head crest, small clawed fingers at the wing bend, short legs",
+   "rigType": "avian",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials",
+   "lead": "A single flying animal, 3D video game asset concept, three-quarter front view from the left slightly from above, the whole animal visible, gliding with both wings fully spread wide open to the sides and level, legs tucked under the body, head forward, beak closed."
+  },
+  {
+   "id": "beast-penguin",
+   "group": "beast",
+   "name": "Пингвин",
+   "prompt": "an emperor penguin: tall upright plump body, black back, head and flippers, white belly, golden-yellow patches on the sides of the neck fading into the chest, long thin slightly curved black beak with an orange stripe, short black feet, short stiff tail",
+   "rigType": "avian",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted feather texture with soft colour variation, soft matte materials",
+   "lead": "A single bird, 3D video game asset concept, three-quarter front view from the left at eye level, the whole bird visible, standing upright on two feet, flippers hanging down at the sides slightly away from the body, beak closed."
+  },
+  {
+   "id": "beast-raptor",
+   "group": "beast",
+   "name": "Велоцираптор",
+   "prompt": "a Velociraptor dinosaur: lean agile body covered with short tan and brown feather-like fuzz with darker stripes on the back and tail, long stiff tail, narrow long head, amber eyes, small clawed arms with a fringe of feathers, strong hind legs with a large raised sickle claw on each foot",
+   "rigType": "quadruped",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted feather texture with soft colour variation, soft matte materials",
+   "lead": "A single dinosaur, 3D video game asset concept, three-quarter front view from the left at eye level, the whole animal visible from nose to tail tip, standing on two strong hind legs, legs straight and clearly separated, body horizontal, tail straight back and level, small arms held close to the chest, head forward and level, mouth closed."
+  },
+  {
+   "id": "beast-trex",
+   "group": "beast",
+   "name": "Тираннозавр",
+   "prompt": "a Tyrannosaurus rex dinosaur: enormous muscular body, pebbly scaly dark brown and olive skin with a lighter tan underside, huge deep head with massive jaws, small bony ridges above the eyes, tiny two-fingered arms, thick powerful hind legs with three clawed toes, long heavy tail",
+   "rigType": "quadruped",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials",
+   "lead": "A single dinosaur, 3D video game asset concept, three-quarter front view from the left at eye level, the whole animal visible from nose to tail tip, standing on two strong hind legs, legs straight and clearly separated, body horizontal, tail straight back and level, small arms held close to the chest, head forward and level, mouth closed."
+  },
+  {
+   "id": "beast-piranha",
+   "group": "beast",
+   "name": "Пиранья",
+   "prompt": "a red-bellied piranha fish: deep rounded flat-sided body, silvery grey scales with small dark speckles on the back, bright red-orange belly and lower fins, blunt head with an underbite jaw and small sharp teeth, red eye, dark tail fin",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials",
+   "lead": "A single sea animal, 3D video game asset concept, strict side view from the left side, head pointing to the left, the whole animal visible from snout to tail tip, body straight and horizontal, mouth closed, all fins visible."
+  },
+  {
+   "id": "beast-dolphin",
+   "group": "beast",
+   "name": "Дельфин",
+   "prompt": "a bottlenose dolphin: smooth streamlined body, grey back fading to a pale cream belly, short rounded beak, curved dorsal fin, two pectoral flippers, horizontal tail flukes",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials",
+   "lead": "A single sea animal, 3D video game asset concept, strict side view from the left side, head pointing to the left, the whole animal visible from snout to tail tip, body straight and horizontal, mouth closed, all fins visible."
+  },
+  {
+   "id": "beast-shark",
+   "group": "beast",
+   "name": "Акула",
+   "prompt": "a great white shark: powerful torpedo-shaped body, slate grey back sharply divided from a white belly, conical pointed snout, black eye, five gill slits, large triangular dorsal fin, long pectoral fins, crescent tail fin",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials",
+   "lead": "A single sea animal, 3D video game asset concept, strict side view from the left side, head pointing to the left, the whole animal visible from snout to tail tip, body straight and horizontal, mouth closed, all fins visible."
+  },
+  {
+   "id": "beast-orca",
+   "group": "beast",
+   "name": "Косатка",
+   "prompt": "an orca killer whale: robust black body with a white belly, white oval eye patch behind the eye, grey saddle patch behind the tall straight dorsal fin, large rounded paddle-shaped pectoral flippers, horizontal tail flukes",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials",
+   "lead": "A single sea animal, 3D video game asset concept, strict side view from the left side, head pointing to the left, the whole animal visible from snout to tail tip, body perfectly straight and horizontal like a torpedo, tail straight in line with the body, not jumping, not bending, mouth closed, all fins visible."
+  },
+  {
+   "id": "beast-plesio",
+   "group": "beast",
+   "name": "Плезиозавр",
+   "prompt": "an Elasmosaurus plesiosaur swimming: its body and limbs look like those of a giant sea turtle without a shell, a smooth rounded body with four big flat sea-turtle flippers, and it has an extremely long thin neck like a snake, as long as the rest of the animal, ending in a small reptile head, plus a short pointed tail; smooth dark teal skin with darker blotches on the back and a pale cream belly",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials",
+   "lead": "A single sea animal, 3D video game asset concept, strict side view from the left side, head pointing to the left, the whole animal visible from snout to tail tip, the long neck stretched straight forward and horizontal, body straight and horizontal, not bending, mouth closed, all four flippers visible."
+  },
+  {
+   "id": "beast-mosa",
+   "group": "beast",
+   "name": "Мозазавр",
+   "prompt": "a Mosasaurus marine reptile: gigantic long crocodile-like body, long pointed head with rows of conical teeth, smooth dark blue-grey scaly skin with darker bands on the back and a pale underside, four paddle-shaped flippers, long deep tail with a downturned shark-like tail fluke",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, hand-painted skin texture with soft colour variation, soft matte materials",
+   "lead": "A single sea animal, 3D video game asset concept, strict side view from the left side, head pointing to the left, the whole animal visible from snout to tail tip, body straight and horizontal, mouth closed, all fins visible."
+  },
+  {
+   "id": "beast-symbiote",
+   "group": "beast",
+   "name": "Симбиот",
+   "rigType": "quadruped",
+   "prompt": "an alien symbiote creature unlike any Earth animal: a smooth streamlined four-legged body made of glossy black living gel, an elongated smooth head with no ears and no nose, two pairs of small glowing white eyes, a cluster of short soft tentacle-like tendrils swept back from the back of the head, a thick neck, a rounded torso, a medium-length tapering tail held straight back, four sturdy legs ending in simple three-toed feet; glowing turquoise bioluminescent veins branch over the body and a row of round glowing turquoise spots runs along the spine; no fur, no whiskers, no horns, no wings",
+   "style": "Stylized semi-realistic look for a wildlife game: chunky readable shapes, slightly simplified proportions, smooth glossy wet-looking skin with soft colour variation"
+  }
+ ]
+}
